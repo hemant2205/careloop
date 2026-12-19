@@ -4,7 +4,8 @@
 
 > **Demo only:** CareLoop is not a medical device or clinical diagnosis system. Attention flags are based only on a simple software rule: pain is at or above 7/10 or temperature is at or above 38 °C.
 
-**Developer:** Hemant Saini
+**Repository Owner:** Riya Jawale
+**GitHub:** https://github.com/riyajawale/careloop
 
 ## Problem Statement
 
@@ -422,3 +423,6 @@ The flag is not a diagnosis, triage result, clinical recommendation, or substitu
 ## License and Use
 
 This project is a demonstration repository for software assessment purposes. It must not be used with real patient data or as a clinical decision-support system.
+## Project Credits
+repository owner: Riya Jawale
+- AI-assisted development: ChatGPT, Claude and CodeZero
